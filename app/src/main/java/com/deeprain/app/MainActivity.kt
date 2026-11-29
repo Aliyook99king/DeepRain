@@ -166,7 +166,7 @@ fun SoundsTab() {
         item(span = { GridItemSpan(maxLineSpan) }) {
             Glass {
                 Text("Rain Intensity", fontWeight = FontWeight.SemiBold)
-                Slider(value = SoundEngine.intensity, onValueChange = { SoundEngine.setIntensity(it) })
+                Slider(value = SoundEngine.intensity, onValueChange = { SoundEngine.changeIntensity(it) })
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                     Text("Drizzle", fontSize = 12.sp, color = Ice)
                     Text("Downpour", fontSize = 12.sp, color = Ice)
