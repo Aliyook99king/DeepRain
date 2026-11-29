@@ -102,7 +102,7 @@ object SoundEngine {
 
     fun toggle(id: String) = setVolume(id, if ((volumes[id] ?: 0f) > 0f) 0f else 0.7f)
 
-    fun setIntensity(i: Float) {
+    fun changeIntensity(i: Float) {
         intensity = i
         setVolume("light_rain", 1f - i)
         setVolume("heavy_rain", i)
